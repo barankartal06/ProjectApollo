@@ -1,0 +1,2 @@
+TEMP_DIR = "D:\Project Apollo\data\temp"
+STEM_OUT_DIR = "D:\Project Apollo\data\processed"

@@ -1,0 +1,12 @@
+demucs==4.0.1
+librosa==0.11.0
+numpy==1.25.2
+soundfile==0.13.1
+audioread==3.0.1
+scipy==1.15.2
+numba==0.61.2
+llvmlite==0.44.0
+matplotlib==3.10.0     
+omegaconf==2.3.0       
+submitit==1.5.3        
+cloudpickle==3.1.1
